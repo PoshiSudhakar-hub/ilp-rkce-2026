@@ -8,10 +8,10 @@ A Python project designed to analyze student marks.
 
 Features:
 
-. Enter and process student marks
-. Calculate total marks
-. Calculate average marks
-. Analyze student performance
+- Enter and process student marks
+- Calculate total marks
+- Calculate average marks
+- Analyze student performance
 
 2. Login System
 
