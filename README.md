@@ -50,3 +50,14 @@ Technologies Used:
 Purpose:
 
 These projects were developed to practice Python programming, logical problem-solving, database handling and application development.
+
+## How to Run
+
+### Marks Analyzer
+Navigate to the marks analyzer folder and run the main Python file.
+
+### Login System
+Navigate to the login folder and run the main Python file.
+
+### Bank Account
+Navigate to the bank account folder and run the main Python file.
